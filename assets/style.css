@@ -1,0 +1,31 @@
+/* PMI Brand Theme Overrides */
+
+/* Sidebar — PMI Purple background with white text */
+[data-testid="stSidebar"] {
+    background-color: #5C2D91;
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Metric cards — orange accent border */
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border-left: 4px solid #E84A0C;
+    padding: 12px 16px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #1A1A1A !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #E84A0C !important;
+}
